@@ -1,2 +1,1 @@
-# Project Elef
-The source code for my project, Project Elef
+Project Elef was released on May 9th, 2024, and I have since published the source code.
